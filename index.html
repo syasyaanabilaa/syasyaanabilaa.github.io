@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Syasya Nabilah | Mobile Programming e-Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+html{scroll-behavior:smooth;}
+body{background:#f5f9fa;color:#333;}
+header{background:linear-gradient(135deg,#009688,#2196f3);color:white;padding:80px 10%;text-align:center;}
+header h1{font-size:3rem;margin-bottom:10px;}
+header h2{font-weight:400;margin-bottom:20px;}
+header p{max-width:800px;margin:auto;line-height:1.8;}
+nav{position:sticky;top:0;z-index:1000;background:white;box-shadow:0 2px 10px rgba(0,0,0,0.1);}
+nav ul{display:flex;justify-content:center;flex-wrap:wrap;list-style:none;}
+nav ul li a{display:block;padding:15px 20px;text-decoration:none;color:#333;font-weight:500;}
+nav ul li a:hover{color:#009688;}
+section{padding:70px 10%;}
+.section-title{text-align:center;color:#009688;font-size:2rem;margin-bottom:40px;}
+.card-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:25px;}
+.card{background:white;border-radius:15px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,0.08);transition:0.3s;}
+.card:hover{transform:translateY(-8px);}
+.card-content{padding:20px;}
+.card h3{color:#009688;margin-bottom:10px;}
+.card p{line-height:1.7;}
+
+/* YouTube Thumbnail Style */
+.yt-thumb{position:relative;width:100%;padding-top:56.25%;background:#000;cursor:pointer;overflow:hidden;display:block;text-decoration:none;}
+.yt-thumb img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;transition:opacity 0.3s;}
+.yt-thumb:hover img{opacity:0.8;}
+.yt-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:68px;height:48px;background:rgba(255,0,0,0.9);border-radius:12px;display:flex;align-items:center;justify-content:center;transition:background 0.3s;}
+.yt-thumb:hover .yt-play{background:rgba(255,0,0,1);}
+.yt-play::after{content:'';display:block;border-left:22px solid white;border-top:13px solid transparent;border-bottom:13px solid transparent;margin-left:4px;}
+.yt-label{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,0.7));color:white;padding:20px 12px 10px;font-size:13px;font-weight:500;}
+
+.profile{background:white;border-radius:15px;padding:30px;box-shadow:0 5px 20px rgba(0,0,0,0.08);}
+.profile-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+.skills{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;}
+.skill{background:#009688;color:white;padding:10px 18px;border-radius:30px;}
+.reflection{background:white;padding:30px;border-radius:15px;line-height:1.9;box-shadow:0 5px 20px rgba(0,0,0,0.08);}
+footer{background:#0f172a;color:white;text-align:center;padding:30px;}
+.sdg-box{background:linear-gradient(135deg,#00c853,#00bcd4);color:white;padding:25px;border-radius:15px;text-align:center;font-size:1.1rem;}
+@media(max-width:768px){
+  header h1{font-size:2rem;}
+  .profile-grid{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Syasya Nabilah</h1>
+  <h2>A216839 | Bachelor in Information Technology</h2>
+  <p>Mobile Programming e-Portfolio showcasing my learning journey in Android development using Kotlin, Jetpack Compose, Room Database, Firebase, APIs, and Sensors throughout the Mobile Programming course at Universiti Kebangsaan Malaysia (UKM).</p>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#sdg">SDG</a></li>
+    <li><a href="#labs">Labs</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#reflection">Reflection</a></li>
+    <li><a href="#skills">Skills</a></li>
+  </ul>
+</nav>
+
+<section id="about">
+  <h2 class="section-title">Student Profile</h2>
+  <div class="profile">
+    <div class="profile-grid">
+      <div>
+        <p><strong>Name:</strong> Syasya Nabilah</p>
+        <p><strong>Matric No:</strong> A216839</p>
+        <p><strong>Programme:</strong> Bachelor in Information Technology</p>
+        <p><strong>Instructor:</strong> Sir Izwan</p>
+      </div>
+      <div>
+        <p>I am a Bachelor in Information Technology student at Universiti Kebangsaan Malaysia (UKM) with a strong interest in mobile application development. This portfolio documents my learning progress from designing user interfaces to developing a complete healthcare application using modern Android technologies.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="sdg">
+  <h2 class="section-title">Sustainable Development Goal</h2>
+  <div class="sdg-box">
+    <h3>SDG 3: Good Health and Well-Being</h3>
+    <br>
+    <p>MySehatNow supports SDG 3 by helping users manage personal health information effectively and encouraging healthier lifestyles through technology-driven healthcare solutions.</p>
+  </div>
+</section>
+
+<section id="labs">
+  <h2 class="section-title">Laboratory Activities</h2>
+  <div class="card-container">
+
+    <div class="card">
+      <a class="yt-thumb" href="https://www.youtube.com/watch?v=6kO5oj-nJcE" target="_blank" rel="noopener">
+        <img src="https://img.youtube.com/vi/6kO5oj-nJcE/hqdefault.jpg" alt="Lab 1 - User Interface" loading="lazy">
+        <div class="yt-play"></div>
+        <div class="yt-label">▶ Tonton di YouTube</div>
+      </a>
+      <div class="card-content">
+        <h3>Lab 1 - User Interface</h3>
+        <p>Learned Jetpack Compose fundamentals using Column, Row, and Box layouts to build structured Android user interfaces.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <a class="yt-thumb" href="https://www.youtube.com/watch?v=MlfRGSCkZSE" target="_blank" rel="noopener">
+        <img src="https://img.youtube.com/vi/MlfRGSCkZSE/hqdefault.jpg" alt="Lab 2 - Interaction" loading="lazy">
+        <div class="yt-play"></div>
+        <div class="yt-label">▶ Tonton di YouTube</div>
+      </a>
+      <div class="card-content">
+        <h3>Lab 2 - Interaction</h3>
+        <p>Developed interactive apps using TextField, Button, and mutableStateOf while learning state management.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <a class="yt-thumb" href="https://www.youtube.com/watch?v=Ck-j8GY_vl0" target="_blank" rel="noopener">
+        <img src="https://img.youtube.com/vi/Ck-j8GY_vl0/hqdefault.jpg" alt="Lab 3 - Material Design" loading="lazy">
+        <div class="yt-play"></div>
+        <div class="yt-label">▶ Tonton di YouTube</div>
+      </a>
+      <div class="card-content">
+        <h3>Lab 3 - Material Design</h3>
+        <p>Applied Material Design principles including themes, typography, cards, colors and animations.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <a class="yt-thumb" href="https://www.youtube.com/watch?v=brvJy9MHg-Q" target="_blank" rel="noopener">
+        <img src="https://img.youtube.com/vi/brvJy9MHg-Q/hqdefault.jpg" alt="Lab 4 - Navigation" loading="lazy">
+        <div class="yt-play"></div>
+        <div class="yt-label">▶ Tonton di YouTube</div>
+      </a>
+      <div class="card-content">
+        <h3>Lab 4 - Navigation</h3>
+        <p>Implemented Navigation Compose and ViewModel for multi-screen Android applications.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <a class="yt-thumb" href="https://www.youtube.com/watch?v=FmBuFbpNkuI" target="_blank" rel="noopener">
+        <img src="https://img.youtube.com/vi/FmBuFbpNkuI/hqdefault.jpg" alt="Lab 5 - Room Database" loading="lazy">
+        <div class="yt-play"></div>
+        <div class="yt-label">▶ Tonton di YouTube</div>
+      </a>
+      <div class="card-content">
+        <h3>Lab 5 - Room Database</h3>
+        <p>Learned Room Database, DAO, Repository Pattern and MVVM Architecture for persistent data storage.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <a class="yt-thumb" href="https://www.youtube.com/watch?v=XomyP00Wbx4" target="_blank" rel="noopener">
+        <img src="https://img.youtube.com/vi/XomyP00Wbx4/hqdefault.jpg" alt="Lab 5 Presentation" loading="lazy">
+        <div class="yt-play"></div>
+        <div class="yt-label">▶ Tonton di YouTube</div>
+      </a>
+      <div class="card-content">
+        <h3>Lab 5 Presentation</h3>
+        <p>Additional presentation explaining Room Database implementation and architecture design.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="projects">
+  <h2 class="section-title">Projects</h2>
+  <div class="card-container">
+
+    <div class="card">
+      <a class="yt-thumb" href="https://www.youtube.com/watch?v=NnvjCFDRjBs" target="_blank" rel="noopener">
+        <img src="https://img.youtube.com/vi/NnvjCFDRjBs/hqdefault.jpg" alt="Project 1 - MySehatNow" loading="lazy">
+        <div class="yt-play"></div>
+        <div class="yt-label">▶ Tonton di YouTube</div>
+      </a>
+      <div class="card-content">
+        <h3>Project 1 - MySehatNow</h3>
+        <p>Developed a healthcare application for managing personal health records using Jetpack Compose Navigation and ViewModel.</p>
+        <br>
+        <p><strong>GitHub:</strong><br>
+        <a href="https://github.com/syasyaanabilaa/A216839_MySehatNow" target="_blank" rel="noopener" style="color:#009688;">github.com/syasyaanabilaa/A216839_MySehatNow</a></p>
+      </div>
+    </div>
+
+    <div class="card">
+      <a class="yt-thumb" href="https://www.youtube.com/watch?v=GW1xyaJvKBk" target="_blank" rel="noopener">
+        <img src="https://img.youtube.com/vi/GW1xyaJvKBk/hqdefault.jpg" alt="Project 2 - MySehatNow" loading="lazy">
+        <div class="yt-play"></div>
+        <div class="yt-label">▶ Tonton di YouTube</div>
+      </a>
+      <div class="card-content">
+        <h3>Project 2 - MySehatNow</h3>
+        <p>Enhanced MySehatNow with Room Database, Firebase Firestore, REST APIs and Sensors to provide intelligent healthcare management capabilities.</p>
+        <br>
+        <p><strong>GitHub:</strong><br>
+        <a href="https://github.com/syasyaanabilaa/A216839_MySehatNow" target="_blank" rel="noopener" style="color:#009688;">github.com/syasyaanabilaa/A216839_MySehatNow</a></p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="reflection">
+  <h2 class="section-title">Reflection & Learning Journey</h2>
+  <div class="reflection">
+    Throughout this course, I progressed from building simple user interfaces to developing a complete Android application integrating databases, cloud services, APIs, and sensors. Each laboratory session introduced new concepts that gradually expanded my technical knowledge and practical skills.
+    <br><br>
+    One of the biggest challenges was understanding how architectural components such as ViewModel, Repository, Room Database, and Firebase interact within a modern Android application. Through continuous practice and project development, I successfully overcame these challenges.
+    <br><br>
+    Developing MySehatNow allowed me to contribute towards SDG 3: Good Health and Well-Being while gaining valuable real-world mobile development experience.
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">Skills & Technology Stack</h2>
+  <div class="skills">
+    <div class="skill">Kotlin</div>
+    <div class="skill">Jetpack Compose</div>
+    <div class="skill">Android Studio</div>
+    <div class="skill">Material Design</div>
+    <div class="skill">Navigation Compose</div>
+    <div class="skill">ViewModel</div>
+    <div class="skill">State Management</div>
+    <div class="skill">Room Database</div>
+    <div class="skill">SQLite</div>
+    <div class="skill">MVVM</div>
+    <div class="skill">Firebase Firestore</div>
+    <div class="skill">REST API</div>
+    <div class="skill">Retrofit</div>
+    <div class="skill">Sensors</div>
+    <div class="skill">GitHub</div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Resources & References</h2>
+  <div class="reflection">
+    • Android Developers Documentation<br>
+    • Jetpack Compose Documentation<br>
+    • Room Database Documentation<br>
+    • Firebase Firestore Documentation<br>
+    • Retrofit Documentation<br>
+    • GitHub
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">AI Assistance Acknowledgement</h2>
+  <div class="reflection">
+    ChatGPT was used as a learning assistant to understand concepts, troubleshoot errors, improve code structure, and assist in preparing documentation, reflections, and portfolio content throughout the Mobile Programming course.
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Syasya Nabilah | Mobile Programming e-Portfolio | UKM</p>
+</footer>
+
+</body>
+</html>
